@@ -21,3 +21,17 @@ Give the standard user access to the docker group
 ```console
 sudo usermod -aG docker <username>
 ```
+
+# Portainer installation
+
+note to self: 8000 may not
+
+```console
+sudo docker volume create portainer.data
+
+sudo docker run -d -p 9443:9443 --name portainer \
+    --restart=always \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v portainer.data:/data \
+    cr.portainer.io/portainer/portainer-ce:linux-arm
+```
