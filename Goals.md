@@ -13,6 +13,7 @@
 - lets encrypt cert
 - File Server/NAS (NFS/Samba)
 - Syncthing
+- Homer Dashboard
 
 # Experiements and learning (Lab)
 - PXE Boot Server
