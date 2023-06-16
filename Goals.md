@@ -1,20 +1,20 @@
 # Common Infrastructure
-Raspberry Pi OS 64bit
-Docker
-Portainer
-Shell in a box
-NoMachine
+- Raspberry Pi OS 64bit
+- Docker
+- Portainer
+- Shell in a box
+- NoMachine
 
 # "Server"
-Add Blocker (Pi Hole/AdGuard home)
-DNS
-DHCP
-VPN Server (OpenVPN, WireGuard)
-lets encrypt cert
-File Server/NAS
-Syncthing
+- Add Blocker (Pi Hole/AdGuard home)
+- DNS
+- DHCP
+- VPN Server (OpenVPN, WireGuard)
+- lets encrypt cert
+- File Server/NAS (NFS/Samba)
+- Syncthing
 
 # Experiements and learning (Lab)
-PXE Boot Server
-qBittorrent
-Grafana
+- PXE Boot Server
+- qBittorrent
+- Grafana
