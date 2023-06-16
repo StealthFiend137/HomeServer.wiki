@@ -18,3 +18,4 @@
 - PXE Boot Server
 - qBittorrent
 - Grafana
+- IP Camera
