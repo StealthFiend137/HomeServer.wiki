@@ -10,7 +10,7 @@
 - DNS
 - DHCP
 - VPN Server (OpenVPN, WireGuard)
-- lets encrypt cert
+- lets encrypt cert (certbot)
 - File Server/NAS (NFS/Samba)
 - Syncthing
 - Homer Dashboard
