@@ -4,7 +4,7 @@
 - Run following from the windows user's folder
 
 # Windows environment set up.
-**This section only needs to be done once per windows user.  To setup a second and subsequent Pi's skip down to [Configure the remote Pi](#configure-the-remote-pi)**
+**This section only needs to be done once per windows user.  To setup a second and subsequent Pi's skip down to [Configure the remote Pi](#configure-the-remote-pi).**
 
 ## Enable the SSH Agent Windows service
 **Skip this step when following this guide and update this page if this is or isn't actually required.**
