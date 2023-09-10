@@ -1,5 +1,5 @@
 # Common Infrastructure
-- SSH [Guide to setting up SSH Key access from windows](ssh)
+- SSH [Setting up SSH key access to Raspberry Pi OS](setting-up-ssh-key-access-to-raspberry-pi-os)
 - Raspberry Pi OS 64bit
 - Docker
 - Portainer
